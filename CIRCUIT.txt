@@ -1,6 +1,0 @@
-ESP32 DevKit v1             DHT22
-----------------             -----
-3V3  ----------------------> VCC
-GPIO 15 -------------------> SDA (DATA)
-GND  ----------------------> GND
-                              NC: leave unconnected
